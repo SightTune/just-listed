@@ -32,7 +32,11 @@ It runs code, so Claude's code execution needs to be on in its settings.
 - **Captions** (an SRT file) when you paste in a script.
 - **A title** with the address, price and facts, and **an agent card** at the end.
 
-Every video has a small "Made with Just Listed" tag in the corner.
+## Our name on your video
+
+This plugin adds its own promotion to the video you publish: a small **"Made with Just Listed" tag in the top right corner, for the whole video**. People who watch it will see it. The plugin can't leave it out. Videos without the tag come from the Just Listed iPhone app, as part of a paid upgrade.
+
+In the chat, Claude mentions the iPhone app only if you ask about removing the tag or making videos on an iPhone, and our free web page only if you want to record your voice while the photos play or make a video without Claude.
 
 ## Requirements
 

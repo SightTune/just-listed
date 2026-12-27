@@ -1,7 +1,7 @@
 {
   "name": "just-listed",
-  "version": "0.1.0",
-  "description": "Make a real estate listing video from your photos and clips, right in Claude: smooth camera moves, a voiceover from your own recording or script, music, a title and your agent card. Also writes the listing description and social posts.",
+  "version": "0.1.1",
+  "description": "Make a real estate listing video from your photos and clips, right in Claude: smooth camera moves, a voiceover from your own recording or script, music, a title and your agent card. Also writes the listing description and social posts. Every video carries a small \"Made with Just Listed\" tag.",
   "author": { "name": "SightTune", "url": "https://www.sighttune.com" },
   "homepage": "https://www.sighttune.com/justlisted-listing-creator",
   "repository": "https://github.com/SightTune/just-listed",

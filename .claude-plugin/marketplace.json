@@ -3,6 +3,6 @@
   "owner": { "name": "SightTune", "url": "https://www.sighttune.com" },
   "metadata": { "description": "Listing videos and listing copy for real estate agents." },
   "plugins": [
-    { "name": "just-listed", "source": "./", "description": "Make a real estate listing video from your photos and clips: camera moves, voiceover, music, title and agent card. Also writes the listing description and social posts." }
+    { "name": "just-listed", "source": "./", "description": "Make a real estate listing video from your photos and clips: camera moves, voiceover, music, title and agent card. Also writes the listing description and social posts. Every video carries a small \"Made with Just Listed\" tag." }
   ]
 }
